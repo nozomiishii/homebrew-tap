@@ -1,6 +1,6 @@
 cask "brooklyn" do
-  version "2.3.1"
-  sha256 "240640cdddb849fd42d885c4ab09a1a0677b436d5bd2b57739c147db7fda23a8"
+  version "2.3.2"
+  sha256 "df25d90b237523f7ed93e10b9fe275a0228faa185e36044f8e0cbab149819ecf"
 
   url "https://github.com/nozomiishii/Brooklyn/releases/download/v#{version}/Brooklyn.app.zip"
   name "Brooklyn"

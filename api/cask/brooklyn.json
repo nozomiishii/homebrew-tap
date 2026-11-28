@@ -8,9 +8,9 @@
   ],
   "desc": "Apple Brooklyn event inspired screen saver for Apple Silicon",
   "homepage": "https://github.com/nozomiishii/Brooklyn",
-  "url": "https://github.com/nozomiishii/Brooklyn/releases/download/v2.3.1/Brooklyn.app.zip",
+  "url": "https://github.com/nozomiishii/Brooklyn/releases/download/v2.3.2/Brooklyn.app.zip",
   "url_specs": {},
-  "version": "2.3.1",
+  "version": "2.3.2",
   "autobump": true,
   "no_autobump_message": null,
   "skip_livecheck": false,
@@ -21,7 +21,7 @@
   "pinned": false,
   "pinned_version": null,
   "outdated": false,
-  "sha256": "240640cdddb849fd42d885c4ab09a1a0677b436d5bd2b57739c147db7fda23a8",
+  "sha256": "df25d90b237523f7ed93e10b9fe275a0228faa185e36044f8e0cbab149819ecf",
   "artifacts": [
     {
       "uninstall": [
@@ -91,11 +91,11 @@
   "disable_replacement_formula": null,
   "disable_replacement_cask": null,
   "disable_args": null,
-  "tap_git_head": "9a3ded8a5353637612cf436bbfebfa48e4d47c98",
+  "tap_git_head": "a3fc833cb94368b761226dcb811cda6bf13a1225",
   "languages": [],
   "ruby_source_path": "Casks/brooklyn.rb",
   "ruby_source_checksum": {
-    "sha256": "5dbf279e201151fab17f01dce2feb5da1f255c917ba74dc20ec8c1e30ee76433"
+    "sha256": "61d2bc283b76e764677c3f787a57d968856fdcb2e2cde381081bd40c5d888efe"
   },
   "variations": {},
   "supported_platforms": [
