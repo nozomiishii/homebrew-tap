@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 # mise が読む cask メタデータを `api/cask/<token>.json` へ生成する。
-# 設計は docs/decisions/screen_saver を使わず宣言的ステップで cask を書く.md
+# 設計は docs/cask-APIメタデータの生成.md
 #
 #   brew ruby scripts/generate-cask-api.rb nozomiishii/tap
 
