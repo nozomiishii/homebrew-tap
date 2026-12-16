@@ -11,13 +11,12 @@ cask "brooklyn" do
   depends_on macos: :tahoe
 
   # 2.0.0 から Brooklyn.app + ScreenSaver App Extension。extension の登録は
-  # アプリの初回起動が行う。背景は Brooklyn 本体の
-  # docs/decisions/saver をやめアプリ + ScreenSaver App Extension で配布する.md
+  # アプリの初回起動が行う。背景は Brooklyn 本体の docs/アーキテクチャ.md
   app "Brooklyn.app"
 
   # 同じパスへの入れ替えでは WallpaperAgent が古い解決済みキャッシュのまま
   # extension を起動し、スクリーンセーバーが黒画面になる。再起動で捨てさせる。
-  # 実測の記録は Brooklyn 本体の docs/architecture.md
+  # 実測の記録は Brooklyn 本体の docs/ScreenSaver-App-Extensionの注意点.md
   postflight_steps do
     terminate_process "WallpaperAgent"
   end
