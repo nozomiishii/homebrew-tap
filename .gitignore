@@ -8,3 +8,6 @@
 # Logs
 *.log
 *.log.*
+
+# Worktree
+.worktrees/
