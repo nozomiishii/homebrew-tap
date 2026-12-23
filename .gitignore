@@ -9,4 +9,5 @@
 *.log
 *.log.*
 
+# Worktree
 .worktrees/
