@@ -29,11 +29,11 @@ aliases:
 brew ruby scripts/generate-cask-api.rb nozomiishii/tap
 ```
 
-実行環境ごとのパスや OS 構成による差分を抑えるため、`scripts/generate-cask-api.rb` では次の処理を入れています。
+実行環境ごとのパスや OS 構成による差分を抑えるため、[scripts/generate-cask-api.rb](../scripts/generate-cask-api.rb) では次の処理を行っています。
 
-- cask の読み込み前に `Cask::Cask.generating_hash!` を呼び、`HOMEBREW_PREFIX` と `HOME` をプレースホルダへ置き換えます。
-- `Homebrew::SimulateSystem.with` で最新の対応 macOS・ARM アーキテクチャを前提にシミュレートします。
-- `tap`・`full_token` を引数の tap 名、`ruby_source_path` をリポジトリルートからの相対パスで上書きし、読み込み元パスによる差分を防ぎます。
+- `HOMEBREW_PREFIX` と `HOME` をプレースホルダへ置き換えます。
+- 最新の対応 macOS・ARM アーキテクチャを前提にシミュレートして生成します。
+- `tap`・`full_token` を引数の tap 名ベースで、`ruby_source_path` をリポジトリ基準の相対パスで上書きします。
 
 ## 更新フロー
 
@@ -41,7 +41,7 @@ brew ruby scripts/generate-cask-api.rb nozomiishii/tap
 
 ## CI での検証
 
-このリポジトリの CI（[.github/workflows/_recommended.yaml](../.github/workflows/_recommended.yaml) の `Validate cask API generation` ジョブ）で、PR と `main` のたびに生成コマンドが通ることを検証しています。
+[.github/workflows/_recommended.yaml](../.github/workflows/_recommended.yaml) の `Validate cask API generation` ジョブで、PR と `main` への push のたびに生成コマンドが通ることを検証しています。
 
 ## デメリット
 
@@ -51,7 +51,7 @@ brew ruby scripts/generate-cask-api.rb nozomiishii/tap
 ## 注意点
 
 - cask の lifecycle hook は、JSON API へ出力でき `mise` でも扱えるよう、Ruby ブロックの `preflight` / `postflight` ではなく `postflight_steps` などの宣言的ステップで書きます。
-- `scripts/generate-cask-api.rb` は Homebrew の内部 API（`Homebrew::API.with_no_api_env`・`Cask::Cask.generating_hash!`・`Homebrew::SimulateSystem.with`・`Cask::CaskLoader::FromPathLoader`・`to_hash_with_variations`）に依存しており、Homebrew の更新で壊れる可能性があります。
+- [scripts/generate-cask-api.rb](../scripts/generate-cask-api.rb) は Homebrew の内部 API に依存しているため、Homebrew の更新で壊れる可能性があります。
 
 ## 見直しのタイミング
 

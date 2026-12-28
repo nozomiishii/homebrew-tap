@@ -2,6 +2,8 @@
 
 ## ドキュメント
 
-ドキュメントの全体マップは [docs/README.md](docs/README.md) にあります。
+ドキュメントの一覧は [docs/README.md](docs/README.md) にあります。
 
-`docs/` 配下の構成と書き方はグローバルの `/doc` スキルに従います。新規ノートを追加したら [docs/README.md](docs/README.md) にも載せます。
+## Cask の更新
+
+`Casks/` を編集したら `brew ruby scripts/generate-cask-api.rb nozomiishii/tap` で `api/cask/` を再生成してください。背景と注意点は [docs/cask-APIメタデータの生成.md](docs/cask-APIメタデータの生成.md) にあります。
