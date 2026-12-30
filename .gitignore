@@ -11,3 +11,9 @@
 
 # Worktree
 .worktrees/
+
+# Node
+node_modules
+
+# lefthook
+lefthook-local.yaml

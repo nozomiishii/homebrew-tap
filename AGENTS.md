@@ -1,5 +1,11 @@
 # Guidelines
 
+## セットアップ
+
+```sh
+mise run setup
+```
+
 ## ドキュメント
 
 ドキュメントの一覧は [docs/README.md](docs/README.md) にあります。
