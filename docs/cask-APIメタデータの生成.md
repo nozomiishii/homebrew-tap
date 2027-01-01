@@ -41,7 +41,7 @@ brew ruby scripts/generate-cask-api.rb nozomiishii/tap
 
 ## CI での検証
 
-[.github/workflows/recommended.yaml](../.github/workflows/recommended.yaml) の `Validate cask API generation` ジョブで、PR と `main` への push のたびに生成コマンドが通ることを検証しています。
+[.github/workflows/ci.yaml](../.github/workflows/ci.yaml) の `Validate cask API generation` ジョブで、PR と `main` への push のたびに生成コマンドが通ることを検証しています。
 
 ## デメリット
 
